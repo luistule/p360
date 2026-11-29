@@ -1,0 +1,35 @@
+{% extends 'web/base.html' %}
+
+{% block title %}Artesanos | Villa 360{% endblock %}
+
+{% block content %}
+<form method="post" class="formulario">
+  {% csrf_token %}
+  <h2>Registro de Artesanos</h2>
+  {{ form.as_p }}
+  <div class="botones">
+    <button type="submit" class="boton">Enviar y guardar</button>
+    <button type="reset" class="boton" style="background:#64748b;">Limpiar</button>
+  </div>
+</form>
+
+<h2 style="text-align:center; color:#1F2A4D; margin-top:32px;">Artesanos registrados</h2>
+<section class="grid">
+  {% for a in artesanos %}
+    <div class="card">
+      <h3>👤 {{ a.nombre }}</h3>
+      <p>📞 {{ a.telefono }}</p>
+      <p>📍 {{ a.comunidad }}</p>
+      <p>🧺 {{ a.producto }}</p>
+      <p>✉️ {{ a.correo }}</p>
+      <p style="margin-top:8px;">📝 {{ a.comentario }}</p>
+      <form method="post" action="{% url 'artesano_eliminar' a.pk %}">
+        {% csrf_token %}
+        <button type="submit" class="boton eliminar">Eliminar</button>
+      </form>
+    </div>
+  {% empty %}
+    <p style="text-align:center; grid-column:1/-1;">Aún no hay artesanos registrados.</p>
+  {% endfor %}
+</section>
+{% endblock %}

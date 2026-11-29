@@ -1,0 +1,61 @@
+{% extends 'web/base.html' %}
+{% load static %}
+
+{% block title %}Artesanías | Villa 360{% endblock %}
+
+{% block content %}
+<section class="hero" style="background-image: linear-gradient(90deg, rgba(20,32,63,.80), rgba(20,32,63,.35)), url('{% static 'web/img/Fondo artesanias.jpeg' %}');">
+  <div>
+    <h1>Artesanías Mazahuas</h1>
+    <p>Descubre el arte tradicional del pueblo mazahua a través de sus productos artesanales.</p>
+  </div>
+</section>
+
+<div class="menu-tabs">
+  <button type="button" onclick="mostrarArtesania('ceramica')">🏺 Cerámica</button>
+  <button type="button" onclick="mostrarArtesania('figuras')">🎎 Figuras</button>
+  <button type="button" onclick="mostrarArtesania('accesorios')">📿 Accesorios</button>
+  <button type="button" onclick="mostrarArtesania('cesteria')">🧺 Cestería</button>
+</div>
+
+<div id="ceramica" class="bloque-seccion">
+  <h2>🏺 Cerámica Mazahua</h2>
+  <p style="text-align:center;">Piezas tradicionales de barro elaboradas con conocimiento heredado entre generaciones.</p>
+</div>
+
+<div id="figuras" class="bloque-seccion oculto">
+  <h2>🎎 Figuras Tradicionales</h2>
+  <p style="text-align:center;">Representaciones artesanales de la vida cotidiana y festiva de la región.</p>
+</div>
+
+<div id="accesorios" class="bloque-seccion oculto">
+  <h2>📿 Accesorios y Cintas</h2>
+  <p style="text-align:center;">Detalles y adornos que acompañan la vestimenta y celebraciones mazahuas.</p>
+</div>
+
+<div id="cesteria" class="bloque-seccion oculto">
+  <h2>🧺 Cestería Mazahua</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="{% static 'web/img/1img.jpeg' %}" alt="Canastas">
+      <h3>Canastas</h3>
+      <p>Recipientes elaborados mediante técnicas de tejido con fibras naturales.</p>
+    </div>
+    <div class="card">
+      <img src="{% static 'web/img/4img.jpeg' %}" alt="Tortilleros">
+      <h3>Tortilleros</h3>
+      <p>Piezas tejidas para conservar y servir tortillas en la mesa.</p>
+    </div>
+    <div class="card">
+      <img src="{% static 'web/img/2mg.jpeg' %}" alt="Chiquihuites">
+      <h3>Chiquihuites</h3>
+      <p>Recipientes tradicionales de tejido resistente para almacenar y transportar.</p>
+    </div>
+    <div class="card">
+      <img src="{% static 'web/img/3img.jpeg' %}" alt="Petates">
+      <h3>Petates</h3>
+      <p>Tejidos artesanales de uso tradicional transmitidos entre generaciones.</p>
+    </div>
+  </div>
+</div>
+{% endblock %}

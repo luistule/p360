@@ -1,0 +1,15 @@
+{% extends 'web/base.html' %}
+
+{% block title %}Eliminar Lugar | Villa 360{% endblock %}
+
+{% block content %}
+<form method="post" class="formulario" style="text-align:center;">
+  {% csrf_token %}
+  <h2>¿Eliminar "{{ lugar.nombre }}"?</h2>
+  <p>Esta acción eliminará el registro de la base de datos.</p>
+  <div class="botones">
+    <button type="submit" class="boton eliminar">Sí, eliminar</button>
+    <a href="{% url 'turismo' %}" class="boton">Cancelar</a>
+  </div>
+</form>
+{% endblock %}
