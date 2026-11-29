@@ -1,0 +1,71 @@
+{% extends 'web/base.html' %}
+{% load static %}
+
+{% block title %}Inicio | Villa 360{% endblock %}
+
+{% block content %}
+<section class="hero">
+  <div>
+    <h1>¡Bienvenidos a Villa 360!</h1>
+    <p>Conoce, valora y comparte la cultura mazahua de Villa de Allende.</p>
+  </div>
+</section>
+
+<section class="grid">
+  <div class="card naranja">
+    <h3>🌸 Tradiciones</h3>
+    <p>Fiestas comunitarias, bendición de semillas y costumbres de la región.</p>
+    <a class="boton" href="{% url 'tradiciones' %}">Entrar</a>
+  </div>
+  <div class="card morado">
+    <h3>🧵 Textiles</h3>
+    <p>Rebozos, faldas y bordados tradicionales de la identidad mazahua.</p>
+    <a class="boton" href="{% url 'textiles' %}">Entrar</a>
+  </div>
+  <div class="card verde">
+    <h3>🍲 Gastronomía</h3>
+    <p>Bebidas tradicionales, platillos de fiesta y dulces de la milpa.</p>
+    <a class="boton" href="{% url 'gastronomia' %}">Entrar</a>
+  </div>
+  <div class="card amarillo">
+    <h3>🏺 Artesanías</h3>
+    <p>Cerámica, cestería, figuras y accesorios elaborados a mano.</p>
+    <a class="boton" href="{% url 'artesanias' %}">Entrar</a>
+  </div>
+  <div class="card azul">
+    <h3>📍 Lugares turísticos</h3>
+    <p>Explora, filtra y administra los sitios representativos de Villa de Allende.</p>
+    <a class="boton" href="{% url 'turismo' %}">Entrar</a>
+  </div>
+  <div class="card rosa">
+    <h3>👩 Artesanos</h3>
+    <p>Registro y consulta de artesanas y artesanos de las comunidades.</p>
+    <a class="boton" href="{% url 'artesanos' %}">Entrar</a>
+  </div>
+  <div class="card rojo">
+    <h3>📲 Contacto</h3>
+    <p>Envía mensajes y consultas directamente a la plataforma.</p>
+    <a class="boton" href="{% url 'contacto' %}">Entrar</a>
+  </div>
+</section>
+
+<section class="historia">
+  <h2>¿Quiénes son los mazahuas?</h2>
+  <p>
+    Los mazahuas son uno de los pueblos indígenas originarios del Estado de México. Su historia,
+    lengua y tradiciones han permanecido vivas durante generaciones,
+    convirtiéndose en una parte fundamental de la identidad cultural de Villa de Allende.
+  </p>
+  <p>
+    La cultura mazahua se distingue por sus textiles bordados, la cerámica, la cestería,
+    la gastronomía tradicional y las celebraciones comunitarias que fortalecen el respeto
+    por la naturaleza y las costumbres de sus antepasados.
+  </p>
+  <p>
+    Esta página, <strong>Villa 360</strong>, tiene como propósito dar a conocer las tradiciones,
+    los lugares turísticos, la gastronomía y el trabajo de los artesanos mazahuas,
+    promoviendo el patrimonio cultural de nuestro municipio.
+  </p>
+  <img src="{% static 'web/img/image mazahuas historia.jpg' %}" alt="Comunidad Mazahua" class="img-historia">
+</section>
+{% endblock %}
