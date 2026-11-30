@@ -4,4 +4,4 @@ from django.apps import AppConfig
 class WebConfig(AppConfig):
     default_auto_field = "django.db.models.BigAutoField"
     name = "web"
-    verbose_name = "Villa 360 - Cultura Mazahua de Villa de Allende"
+    verbose_name = "Villa 360 - Portal Comunitario y Turístico"
